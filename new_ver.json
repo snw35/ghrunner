@@ -5,13 +5,13 @@
       "version": "13.0.3-base-ubuntu24.04"
     },
     "DOCKER": {
-      "version": "5:29.10.1-1~ubuntu.22.04~jammy"
+      "version": "5:29.10.2-1~ubuntu.22.04~jammy"
     },
     "GHRUNNER": {
-      "version": "2.338.2",
-      "gitref": "refs/tags/v2.338.2",
-      "revision": "d1eb12d4b115c301201de27d667284e1a80f2ab5",
-      "url": "https://github.com/actions/runner/releases/tag/v2.338.2"
+      "version": "2.339.0",
+      "gitref": "refs/tags/v2.339.0",
+      "revision": "13844c3ec5197013b6e4d18e8931a5abaf4d6c37",
+      "url": "https://github.com/actions/runner/releases/tag/v2.339.0"
     }
   }
 }

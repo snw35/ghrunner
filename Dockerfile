@@ -6,10 +6,10 @@ COPY docker-entrypoint.sh /docker-entrypoint.sh
 
 WORKDIR /opt
 
-ENV GHRUNNER_VERSION=2.338.2
+ENV GHRUNNER_VERSION=2.339.0
 ENV GHRUNNER_URL=https://github.com/actions/runner/releases/download/v${GHRUNNER_VERSION}
 ENV GHRUNNER_FILENAME=actions-runner-linux-x64-${GHRUNNER_VERSION}.tar.gz
-ENV GHRUNNER_SHA256=baebf204307bac6193480852732f0aba2ae97b6c5597c244f4d5558390147c40
+ENV GHRUNNER_SHA256=f0838d46be1acab720e7d01fdb60ff7b3b5b6c763c3de9d045aadfcbbb4a1599
 
 RUN apt-get update \
     && apt-get install -y \
@@ -30,7 +30,7 @@ RUN apt-get update \
 
 COPY docker.sources /etc/apt/sources.list.d/docker.sources
 
-ENV DOCKER_VERSION=5:29.10.1-1~ubuntu.22.04~jammy
+ENV DOCKER_VERSION=5:29.10.2-1~ubuntu.22.04~jammy
 
 RUN install -m 0755 -d /etc/apt/keyrings \
     && curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc \
